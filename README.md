@@ -27,7 +27,3 @@ Exercícios da disciplina de **Estrutura de Dados** do curso de ADS da **Fatec J
 - Funções e listas
 - Conversor de temperatura (básico, médio e avançado)
 - Agenda de contatos (inserir, buscar, editar, ordenar e apagar)
-
-
-## 👩‍💻 Autora
-Feito por **Letícia** — [GitHub](https://github.com/leticiapgilioti)
