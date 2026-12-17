@@ -28,11 +28,6 @@ Exercícios da disciplina de **Estrutura de Dados** do curso de ADS da **Fatec J
 - Conversor de temperatura (básico, médio e avançado)
 - Agenda de contatos (inserir, buscar, editar, ordenar e apagar)
 
-## ▶️ Como rodar
-Com o Python 3 instalado, é só rodar qualquer arquivo:
-```bash
-python3 exercicios/temperatura/basico.py
-```
 
 ## 👩‍💻 Autora
 Feito por **Letícia** — [GitHub](https://github.com/leticiapgilioti)
